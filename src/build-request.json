@@ -1,0 +1,228 @@
+{
+  "kind": "build_request",
+  "title": "Build Chaat Di Hatti Kurukshetra cafe website",
+  "projectName": "Chaat Di Hatti Kurukshetra",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a header component displaying 'Chaat Di Hatti Kurukshetra' in large bold text with tagline 'Best Chaat, Pizza & Street Food in Kurukshetra' beneath it",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-1"
+        ],
+        "quotes": [
+          "At the top header, display big bold text: Chaat Di Hatti Kurukshetra Tagline: Best Chaat, Pizza & Street Food in Kurukshetra"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Header displays cafe name in large, bold typography",
+        "Tagline appears below the cafe name",
+        "Header is visible at the top of the page"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Add three prominent clickable buttons in the header linking to Google Reviews, Instagram, and Facebook pages that open in new tabs",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-1"
+        ],
+        "quotes": [
+          "Add three big clickable buttons at the top: 1) Google Reviews 2) Instagram 3) Facebook Page"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Three buttons are displayed prominently in the header",
+        "Buttons are labeled 'Google Reviews', 'Instagram', and 'Facebook Page'",
+        "Each button opens the respective external URL in a new tab",
+        "Buttons are large and easily tappable on mobile devices"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create a hero section displaying generated food images of Pizza, Golgappe (Pani Puri), and Chaat items (Aloo Tikki, Papdi Chaat, Dahi Puri) in Indian street food style",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-1"
+        ],
+        "quotes": [
+          "On the homepage hero section, add food images of: - Pizza - Golgappe (Pani Puri) - Chaat items (Aloo Tikki, Papdi Chaat, Dahi Puri) Use attractive Indian street food style photos"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section displays all specified food images",
+        "Images are rendered from generated static assets",
+        "Images follow Indian street food visual style",
+        "Hero section is visually prominent on the homepage"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Build an About Us section containing the story of Chaat Di Hatti Kurukshetra and its specialties",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-1"
+        ],
+        "quotes": [
+          "About Us (story of Chaat Di Hatti Kurukshetra and specialties)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "About Us section is present on the homepage",
+        "Section includes descriptive text about the cafe's story",
+        "Section highlights the cafe's specialties",
+        "Content is clearly readable and well-formatted"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Create a Menu Highlights section displaying menu items with generated food images",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-1"
+        ],
+        "quotes": [
+          "Menu Highlights with food images"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Menu Highlights section displays multiple menu items",
+        "Each menu item includes a generated food image",
+        "Menu items are clearly labeled with names",
+        "Section is visually organized and easy to browse"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Add a Location section with an embedded Google Maps iframe showing the cafe's location",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-1"
+        ],
+        "quotes": [
+          "Location with Google Maps embed"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Location section includes a Google Maps embed",
+        "Map is interactive and displays the correct location",
+        "Map is responsive and works on mobile devices"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Implement a Customer Reviews section with a prominent 'Leave a Review' button that opens the Google Reviews page",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-1"
+        ],
+        "quotes": [
+          "Customer Reviews section with a button 'Leave a Review'",
+          "Make the website simple so customers can leave reviews in one click without wasting time"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Customer Reviews section is visible on the homepage",
+        "'Leave a Review' button is prominently displayed",
+        "Button opens the Google Reviews page in a new tab with one click",
+        "Button is large and easily accessible on mobile"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Create a Contact section with three action buttons: 'Call Now' (tel: link), 'WhatsApp' (WhatsApp link), and 'Get Directions' (Google Maps directions link)",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-1"
+        ],
+        "quotes": [
+          "Contact section with Call Now, WhatsApp, and Get Directions buttons"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact section displays three action buttons",
+        "'Call Now' button initiates a phone call via tel: protocol",
+        "'WhatsApp' button opens WhatsApp with pre-filled message",
+        "'Get Directions' button opens Google Maps directions",
+        "All buttons are large and mobile-friendly"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Apply a bright Indian street food theme design using red, yellow, and white colors throughout the website with mobile-first responsive layout and large, easily tappable buttons",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-1"
+        ],
+        "quotes": [
+          "Design style: - Bright Indian street food theme - Colors: red, yellow, white - Fast loading and mobile-first - Big buttons for easy customer use"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Color scheme uses red, yellow, and white as primary colors",
+        "Design reflects Indian street food aesthetic",
+        "Layout is fully responsive and mobile-first",
+        "All interactive buttons are large and easy to tap on mobile devices",
+        "Page loads quickly with optimized assets"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Add SEO meta tags and content optimization for keywords: 'Chaat in Kurukshetra', 'Best Golgappe Kurukshetra', 'Pizza Cafe Kurukshetra', 'Street Food Kurukshetra'",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-1"
+        ],
+        "quotes": [
+          "Add SEO keywords: Chaat in Kurukshetra, Best Golgappe Kurukshetra, Pizza Cafe Kurukshetra, Street Food Kurukshetra"
+        ]
+      },
+      "acceptanceCriteria": [
+        "HTML meta tags include specified SEO keywords",
+        "Page title and description are optimized for local search",
+        "Content naturally incorporates target keywords",
+        "Meta tags are properly formatted in the document head"
+      ]
+    }
+  ],
+  "constraints": [
+    "Use only React with TypeScript for frontend implementation",
+    "Apply Tailwind CSS for all styling",
+    "Ensure mobile-first responsive design",
+    "External links (Google Reviews, Instagram, Facebook, WhatsApp) must open in new tabs",
+    "All generated food images must be served as static assets from frontend/public/assets/generated"
+  ],
+  "nonGoals": [
+    "Backend data storage or API endpoints",
+    "User authentication or login system",
+    "Online ordering or payment processing",
+    "Real-time chat or messaging features",
+    "Admin dashboard for content management",
+    "Dynamic menu updates from database"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Vibrant Indian street food style photo of a pizza with colorful toppings (pizza-hero.dim_800x600.png)",
+      "Appetizing photo of Golgappe (Pani Puri) in Indian street food style with water-filled puris and garnishes (golgappe-hero.dim_800x600.png)",
+      "Colorful Indian street food style photo of Aloo Tikki with chutneys and garnishes (aloo-tikki.dim_600x450.png)",
+      "Vibrant photo of Papdi Chaat with yogurt, chutneys, and toppings in Indian street food style (papdi-chaat.dim_600x450.png)",
+      "Appetizing photo of Dahi Puri with yogurt filling and garnishes in Indian street food style (dahi-puri.dim_600x450.png)",
+      "Indian street food style photo of assorted chaat items on a platter (chaat-platter.dim_800x600.png)",
+      "Photo of samosas with chutney in Indian street food style (samosa-menu.dim_400x300.png)",
+      "Photo of crispy pakoras with green chutney in Indian street food style (pakora-menu.dim_400x300.png)",
+      "Photo of pav bhaji with buttered pav in Indian street food style (pav-bhaji-menu.dim_400x300.png)"
+    ],
+    "edits": []
+  }
+}

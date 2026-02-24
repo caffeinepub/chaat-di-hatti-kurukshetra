@@ -1,0 +1,262 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Chaat Di Hatti Kurukshetra Cafe Website",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create header component with cafe name and tagline",
+      "acceptanceCriteria": [
+        "Header displays cafe name in large, bold typography",
+        "Tagline appears below the cafe name",
+        "Header is visible at the top of the page"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "create",
+          "description": "Create Header component displaying 'Chaat Di Hatti Kurukshetra' in large bold text with tagline 'Best Chaat, Pizza & Street Food in Kurukshetra' beneath it using Tailwind CSS"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Header component at the top of the main app layout"
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Add social media and review buttons to header",
+      "acceptanceCriteria": [
+        "Three buttons are displayed prominently in the header",
+        "Buttons are labeled 'Google Reviews', 'Instagram', and 'Facebook Page'",
+        "Each button opens the respective external URL in a new tab",
+        "Buttons are large and easily tappable on mobile devices"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "modify",
+          "description": "Add three prominent clickable buttons for Google Reviews, Instagram, and Facebook with target='_blank' and rel='noopener noreferrer', styled with large touch-friendly dimensions using Tailwind CSS"
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Create hero section with generated food images",
+      "acceptanceCriteria": [
+        "Hero section displays all specified food images",
+        "Images are rendered from generated static assets",
+        "Images follow Indian street food visual style",
+        "Hero section is visually prominent on the homepage"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "create",
+          "description": "Create HeroSection component displaying generated food images: frontend/public/assets/generated/pizza-hero.dim_800x600.png, frontend/public/assets/generated/golgappe-hero.dim_800x600.png, frontend/public/assets/generated/aloo-tikki.dim_600x450.png, frontend/public/assets/generated/papdi-chaat.dim_600x450.png, and frontend/public/assets/generated/dahi-puri.dim_600x450.png in a visually prominent layout using Tailwind CSS grid or flexbox"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the HeroSection component below the Header in the main app layout"
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Build About Us section with cafe story and specialties",
+      "acceptanceCriteria": [
+        "About Us section is present on the homepage",
+        "Section includes descriptive text about the cafe's story",
+        "Section highlights the cafe's specialties",
+        "Content is clearly readable and well-formatted"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/AboutUs.tsx",
+          "operation": "create",
+          "description": "Create AboutUs component with the story of Chaat Di Hatti Kurukshetra, highlighting specialties like authentic chaat, golgappe, pizza, and street food offerings, styled with Tailwind CSS for readability"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the AboutUs component below the HeroSection in the main app layout"
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Create Menu Highlights section with generated food images",
+      "acceptanceCriteria": [
+        "Menu Highlights section displays multiple menu items",
+        "Each menu item includes a generated food image",
+        "Menu items are clearly labeled with names",
+        "Section is visually organized and easy to browse"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/MenuHighlights.tsx",
+          "operation": "create",
+          "description": "Create MenuHighlights component displaying menu items with generated food images: frontend/public/assets/generated/chaat-platter.dim_800x600.png, frontend/public/assets/generated/samosa-menu.dim_400x300.png, frontend/public/assets/generated/pakora-menu.dim_400x300.png, and frontend/public/assets/generated/pav-bhaji-menu.dim_400x300.png. Each item should have a label and be organized in a responsive grid using Tailwind CSS"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the MenuHighlights component below the AboutUs section in the main app layout"
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Add Location section with Google Maps embed",
+      "acceptanceCriteria": [
+        "Location section includes a Google Maps embed",
+        "Map is interactive and displays the correct location",
+        "Map is responsive and works on mobile devices"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Location.tsx",
+          "operation": "create",
+          "description": "Create Location component with an embedded Google Maps iframe showing the cafe's location in Kurukshetra, styled responsively with Tailwind CSS to work on all device sizes"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Location component below the MenuHighlights section in the main app layout"
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Implement Customer Reviews section with review button",
+      "acceptanceCriteria": [
+        "Customer Reviews section is visible on the homepage",
+        "'Leave a Review' button is prominently displayed",
+        "Button opens the Google Reviews page in a new tab with one click",
+        "Button is large and easily accessible on mobile"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/CustomerReviews.tsx",
+          "operation": "create",
+          "description": "Create CustomerReviews component with a prominent 'Leave a Review' button that opens the Google Reviews page in a new tab with target='_blank' and rel='noopener noreferrer', styled as a large, mobile-friendly button using Tailwind CSS"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the CustomerReviews component below the Location section in the main app layout"
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Create Contact section with action buttons",
+      "acceptanceCriteria": [
+        "Contact section displays three action buttons",
+        "'Call Now' button initiates a phone call via tel: protocol",
+        "'WhatsApp' button opens WhatsApp with pre-filled message",
+        "'Get Directions' button opens Google Maps directions",
+        "All buttons are large and mobile-friendly"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Contact.tsx",
+          "operation": "create",
+          "description": "Create Contact component with three large action buttons: 'Call Now' (tel: link), 'WhatsApp' (WhatsApp link with pre-filled message), and 'Get Directions' (Google Maps directions link), all styled as large, mobile-friendly buttons using Tailwind CSS"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Contact component below the CustomerReviews section in the main app layout"
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Apply Indian street food theme with mobile-first responsive design",
+      "acceptanceCriteria": [
+        "Color scheme uses red, yellow, and white as primary colors",
+        "Design reflects Indian street food aesthetic",
+        "Layout is fully responsive and mobile-first",
+        "All interactive buttons are large and easy to tap on mobile devices",
+        "Page loads quickly with optimized assets"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update global styles to apply bright Indian street food theme using red, yellow, and white color palette. Define CSS custom properties for primary colors and ensure mobile-first responsive typography"
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme with custom colors for Indian street food aesthetic (red, yellow, white variations) and configure mobile-first breakpoints and large button sizing utilities"
+        },
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "modify",
+          "description": "Apply theme colors and mobile-first responsive styling to Header component using configured Tailwind classes"
+        },
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Apply theme colors and mobile-first responsive styling to HeroSection component using configured Tailwind classes"
+        },
+        {
+          "path": "frontend/src/components/AboutUs.tsx",
+          "operation": "modify",
+          "description": "Apply theme colors and mobile-first responsive styling to AboutUs component using configured Tailwind classes"
+        },
+        {
+          "path": "frontend/src/components/MenuHighlights.tsx",
+          "operation": "modify",
+          "description": "Apply theme colors and mobile-first responsive styling to MenuHighlights component using configured Tailwind classes"
+        },
+        {
+          "path": "frontend/src/components/Location.tsx",
+          "operation": "modify",
+          "description": "Apply theme colors and mobile-first responsive styling to Location component using configured Tailwind classes"
+        },
+        {
+          "path": "frontend/src/components/CustomerReviews.tsx",
+          "operation": "modify",
+          "description": "Apply theme colors and mobile-first responsive styling to CustomerReviews component using configured Tailwind classes"
+        },
+        {
+          "path": "frontend/src/components/Contact.tsx",
+          "operation": "modify",
+          "description": "Apply theme colors and mobile-first responsive styling to Contact component using configured Tailwind classes"
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Add SEO meta tags and content optimization",
+      "acceptanceCriteria": [
+        "HTML meta tags include specified SEO keywords",
+        "Page title and description are optimized for local search",
+        "Content naturally incorporates target keywords",
+        "Meta tags are properly formatted in the document head"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Add SEO meta tags including title, description, and keywords targeting 'Chaat in Kurukshetra', 'Best Golgappe Kurukshetra', 'Pizza Cafe Kurukshetra', and 'Street Food Kurukshetra' in the document head"
+        },
+        {
+          "path": "frontend/src/components/AboutUs.tsx",
+          "operation": "modify",
+          "description": "Incorporate target SEO keywords naturally in the About Us content text"
+        },
+        {
+          "path": "frontend/src/components/MenuHighlights.tsx",
+          "operation": "modify",
+          "description": "Incorporate target SEO keywords naturally in menu item descriptions and section heading"
+        }
+      ]
+    }
+  ]
+}

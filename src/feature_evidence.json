@@ -1,0 +1,202 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-header-component-displaying-chaat-di-hatti-kurukshetra-in-large-bold-text-with-tagline-best-chaat-pizza-street-food-in-kurukshetra-beneath-it",
+      "featureTitle": "Create a header component displaying 'Chaat Di Hatti Kurukshetra' in large bold text with tagline 'Best Chaat, Pizza & Street Food in Kurukshetra' beneath it",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Header.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-three-prominent-clickable-buttons-in-the-header-linking-to-google-reviews-instagram-and-facebook-pages-that-open-in-new-tabs",
+      "featureTitle": "Add three prominent clickable buttons in the header linking to Google Reviews, Instagram, and Facebook pages that open in new tabs",
+      "files": [
+        "frontend/src/components/Header.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-hero-section-displaying-generated-food-images-of-pizza-golgappe-pani-puri-and-chaat-items-aloo-tikki-papdi-chaat-dahi-puri-in-indian-street-food-style",
+      "featureTitle": "Create a hero section displaying generated food images of Pizza, Golgappe (Pani Puri), and Chaat items (Aloo Tikki, Papdi Chaat, Dahi Puri) in Indian street food style",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/HeroSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-an-about-us-section-containing-the-story-of-chaat-di-hatti-kurukshetra-and-its-specialties",
+      "featureTitle": "Build an About Us section containing the story of Chaat Di Hatti Kurukshetra and its specialties",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/AboutUs.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-menu-highlights-section-displaying-menu-items-with-generated-food-images",
+      "featureTitle": "Create a Menu Highlights section displaying menu items with generated food images",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/MenuHighlights.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-location-section-with-an-embedded-google-maps-iframe-showing-the-cafe-s-location",
+      "featureTitle": "Add a Location section with an embedded Google Maps iframe showing the cafe's location",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Location.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-customer-reviews-section-with-a-prominent-leave-a-review-button-that-opens-the-google-reviews-page",
+      "featureTitle": "Implement a Customer Reviews section with a prominent 'Leave a Review' button that opens the Google Reviews page",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/CustomerReviews.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-contact-section-with-three-action-buttons-call-now-tel-link-whatsapp-whatsapp-link-and-get-directions-google-maps-directions-link",
+      "featureTitle": "Create a Contact section with three action buttons: 'Call Now' (tel: link), 'WhatsApp' (WhatsApp link), and 'Get Directions' (Google Maps directions link)",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Contact.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-bright-indian-street-food-theme-design-using-red-yellow-and-white-colors-throughout-the-website-with-mobile-first-responsive-layout-and-large-easily-tappable-buttons",
+      "featureTitle": "Apply a bright Indian street food theme design using red, yellow, and white colors throughout the website with mobile-first responsive layout and large, easily tappable buttons",
+      "files": [
+        "frontend/src/components/AboutUs.tsx",
+        "frontend/src/components/Contact.tsx",
+        "frontend/src/components/CustomerReviews.tsx",
+        "frontend/src/components/Header.tsx",
+        "frontend/src/components/HeroSection.tsx",
+        "frontend/src/components/Location.tsx",
+        "frontend/src/components/MenuHighlights.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-seo-meta-tags-and-content-optimization-for-keywords-chaat-in-kurukshetra-best-golgappe-kurukshetra-pizza-cafe-kurukshetra-street-food-kurukshetra",
+      "featureTitle": "Add SEO meta tags and content optimization for keywords: 'Chaat in Kurukshetra', 'Best Golgappe Kurukshetra', 'Pizza Cafe Kurukshetra', 'Street Food Kurukshetra'",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/components/AboutUs.tsx",
+        "frontend/src/components/MenuHighlights.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

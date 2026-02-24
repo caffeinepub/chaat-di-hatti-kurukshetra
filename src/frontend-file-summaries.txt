@@ -1,0 +1,14 @@
+{
+  "frontend/src/App.tsx": "Main application component that renders the complete website structure with Header, HeroSection, AboutUs, MenuHighlights, Location, CustomerReviews, Contact, and Footer components in a single-page layout.",
+  "frontend/src/components/Header.tsx": "Sticky header component displaying the cafe name, tagline, and three prominent social media buttons (Google Reviews, Instagram, Facebook) that open external links in new tabs with mobile-friendly styling.",
+  "frontend/src/components/HeroSection.tsx": "Hero section showcasing five food images (Pizza, Golgappe, Aloo Tikki, Papdi Chaat, Dahi Puri) in a responsive grid layout with overlay titles and hover effects.",
+  "frontend/src/components/AboutUs.tsx": "About section featuring the cafe's story, specialties, and three feature cards highlighting authentic flavors, quality ingredients, and passion, with SEO-optimized content mentioning key search terms.",
+  "frontend/src/components/MenuHighlights.tsx": "Menu section displaying four signature dishes (Chaat Platter, Samosas, Pakoras, Pav Bhaji) with images and descriptions in a responsive card grid with hover animations.",
+  "frontend/src/components/Location.tsx": "Location section with an embedded Google Maps iframe showing the cafe's location in Kurukshetra with responsive styling and border treatment.",
+  "frontend/src/components/CustomerReviews.tsx": "Customer reviews section with a prominent \"Leave a Review\" button linking to Google Reviews and three sample testimonials displayed in card format.",
+  "frontend/src/components/Contact.tsx": "Contact section with three large action buttons (Call Now, WhatsApp, Get Directions) using tel:, WhatsApp, and Google Maps protocols, plus opening hours information.",
+  "frontend/src/components/Footer.tsx": "Footer component displaying copyright information and attribution link to caffeine.ai with UTM tracking parameters and heart icon.",
+  "frontend/src/index.css": "Global styles defining the Indian street food color theme using OKLCH color system with vibrant red primary, golden yellow secondary, and warm accent colors for both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with custom border radius values (xl, 2xl) and additional box shadow (3xl) for enhanced visual depth.",
+  "frontend/index.html": "HTML entry point with comprehensive SEO meta tags including title, description, keywords, Open Graph, and Twitter Card tags optimized for local search in Kurukshetra."
+}

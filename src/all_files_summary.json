@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Empty Motoko actor file serving as the backend entry point with no implemented functionality.",
+  "feature_evidence.json": "Feature evidence report documenting 9 implemented features including header, hero section, about us, menu highlights, location, customer reviews, contact, footer, and SEO components with high confidence test mappings.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of all frontend files describing component purposes, styling configurations, and SEO optimizations for the Chaat Di Hatti Kurukshetra website.",
+  "frontend/index.css": "Global Tailwind CSS styles defining OKLCH color system variables for light and dark themes with Indian street food-inspired color palette (vibrant red primary, golden yellow secondary).",
+  "frontend/index.html": "HTML entry point with comprehensive SEO meta tags (title, description, keywords, Open Graph, Twitter Card) optimized for local Kurukshetra street food searches.",
+  "frontend/src/App.tsx": "Main React application component orchestrating the single-page layout by rendering Header, HeroSection, AboutUs, MenuHighlights, Location, CustomerReviews, Contact, and Footer components.",
+  "frontend/src/components/AboutUs.tsx": "About section component featuring the cafe's story with SEO-optimized content and three feature cards (Authentic Flavors, Quality Ingredients, Made with Love) using Lucide icons.",
+  "frontend/src/components/Contact.tsx": "Contact section with three large action buttons (Call Now, WhatsApp, Get Directions) using tel:, WhatsApp API, and Google Maps protocols, plus opening hours display.",
+  "frontend/src/components/CustomerReviews.tsx": "Customer reviews section featuring a prominent 'Leave a Review' button linking to Google Reviews and three sample 5-star testimonials in card layout.",
+  "frontend/src/components/Footer.tsx": "Footer component displaying copyright information and attribution link to caffeine.ai with UTM tracking parameters and heart icon decoration.",
+  "frontend/src/components/Header.tsx": "Sticky header component with cafe name, tagline, and three prominent social media buttons (Google Reviews, Instagram, Facebook) that open external links in new tabs with responsive styling.",
+  "frontend/src/components/HeroSection.tsx": "Displays a responsive grid of food hero images (pizza, golgappe, aloo tikki, papdi chaat, dahi puri) with overlay titles and hover effects using gradient backgrounds.",
+  "frontend/src/components/Location.tsx": "Renders a location section with a Google Maps iframe embed showing the cafe's location in Kurukshetra with a centered heading and map pin icon.",
+  "frontend/src/components/MenuHighlights.tsx": "Displays a grid of four menu items (chaat platter, samosas, pakoras, pav bhaji) with images, names, and descriptions in card format with hover animations.",
+  "frontend/src/hooks/useActor.ts": "Custom React hook that creates and manages an ICP backend actor instance based on Internet Identity authentication state, invalidating dependent queries when the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides Internet Identity authentication context and hooks for ICP, managing login/logout state, identity persistence, and AuthClient lifecycle with delegation validation.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom Indian street food theme colors (vibrant red, golden yellow) for both light and dark modes using OKLCH color space.",
+  "frontend/src/main.tsx": "Application entry point that sets up React Query and Internet Identity providers, then renders the root App component.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with custom color variables, border radius utilities, animations, and plugins for typography and container queries.",
+  "project_state.json": "Project metadata defining the Chaat Di Hatti Kurukshetra website requirements, architectural notes, existing features, and detailed image generation specifications for Indian street food photography."
+}

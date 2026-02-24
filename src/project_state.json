@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Mobile-friendly website for Chaat Di Hatti Kurukshetra cafe featuring menu highlights, social media integration, customer reviews, and contact options with Indian street food theme",
+  "architectural_notes": [
+    "Mobile-first responsive design with fast loading optimization",
+    "Social media integration for Google Reviews, Instagram, and Facebook",
+    "One-click review submission workflow",
+    "Google Maps API integration for location embed",
+    "Color scheme: red, yellow, white for Indian street food aesthetic"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Vibrant Indian street food style photo of a pizza with colorful toppings (pizza-hero.dim_800x600.png)\n- Appetizing photo of Golgappe (Pani Puri) in Indian street food style with water-filled puris and garnishes (golgappe-hero.dim_800x600.png)\n- Colorful Indian street food style photo of Aloo Tikki with chutneys and garnishes (aloo-tikki.dim_600x450.png)\n- Vibrant photo of Papdi Chaat with yogurt, chutneys, and toppings in Indian street food style (papdi-chaat.dim_600x450.png)\n- Appetizing photo of Dahi Puri with yogurt filling and garnishes in Indian street food style (dahi-puri.dim_600x450.png)\n- Indian street food style photo of assorted chaat items on a platter (chaat-platter.dim_800x600.png)\n- Photo of samosas with chutney in Indian street food style (samosa-menu.dim_400x300.png)\n- Photo of crispy pakoras with green chutney in Indian street food style (pakora-menu.dim_400x300.png)\n- Photo of pav bhaji with buttered pav in Indian street food style (pav-bhaji-menu.dim_400x300.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-header-component-displaying-chaat-di-hatti-kurukshetra-in-large-bold-text-with-tagline-best-chaat-pizza-street-food-in-kurukshetra-beneath-it",
+      "title": "Create a header component displaying 'Chaat Di Hatti Kurukshetra' in large bold text with tagline 'Best Chaat, Pizza & Street Food in Kurukshetra' beneath it",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-three-prominent-clickable-buttons-in-the-header-linking-to-google-reviews-instagram-and-facebook-pages-that-open-in-new-tabs",
+      "title": "Add three prominent clickable buttons in the header linking to Google Reviews, Instagram, and Facebook pages that open in new tabs",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-hero-section-displaying-generated-food-images-of-pizza-golgappe-pani-puri-and-chaat-items-aloo-tikki-papdi-chaat-dahi-puri-in-indian-street-food-style",
+      "title": "Create a hero section displaying generated food images of Pizza, Golgappe (Pani Puri), and Chaat items (Aloo Tikki, Papdi Chaat, Dahi Puri) in Indian street food style",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-an-about-us-section-containing-the-story-of-chaat-di-hatti-kurukshetra-and-its-specialties",
+      "title": "Build an About Us section containing the story of Chaat Di Hatti Kurukshetra and its specialties",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-menu-highlights-section-displaying-menu-items-with-generated-food-images",
+      "title": "Create a Menu Highlights section displaying menu items with generated food images",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-location-section-with-an-embedded-google-maps-iframe-showing-the-cafe-s-location",
+      "title": "Add a Location section with an embedded Google Maps iframe showing the cafe's location",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-customer-reviews-section-with-a-prominent-leave-a-review-button-that-opens-the-google-reviews-page",
+      "title": "Implement a Customer Reviews section with a prominent 'Leave a Review' button that opens the Google Reviews page",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-contact-section-with-three-action-buttons-call-now-tel-link-whatsapp-whatsapp-link-and-get-directions-google-maps-directions-link",
+      "title": "Create a Contact section with three action buttons: 'Call Now' (tel: link), 'WhatsApp' (WhatsApp link), and 'Get Directions' (Google Maps directions link)",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-bright-indian-street-food-theme-design-using-red-yellow-and-white-colors-throughout-the-website-with-mobile-first-responsive-layout-and-large-easily-tappable-buttons",
+      "title": "Apply a bright Indian street food theme design using red, yellow, and white colors throughout the website with mobile-first responsive layout and large, easily tappable buttons",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-seo-meta-tags-and-content-optimization-for-keywords-chaat-in-kurukshetra-best-golgappe-kurukshetra-pizza-cafe-kurukshetra-street-food-kurukshetra",
+      "title": "Add SEO meta tags and content optimization for keywords: 'Chaat in Kurukshetra', 'Best Golgappe Kurukshetra', 'Pizza Cafe Kurukshetra', 'Street Food Kurukshetra'",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Header with cafe name, tagline, and social media buttons (Google Reviews, Instagram, Facebook)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Hero section with food images (Pizza, Golgappe, Chaat items)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "About Us section with cafe story and specialties",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Menu Highlights section with food images",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Location section with Google Maps embed",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Customer Reviews section with Leave a Review button",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Contact section with Call Now, WhatsApp, and Get Directions buttons",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Indian street food theme design (red, yellow, white colors, mobile-first, fast loading)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "SEO optimization for Kurukshetra food keywords",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Chaat Di Hatti Kurukshetra",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
